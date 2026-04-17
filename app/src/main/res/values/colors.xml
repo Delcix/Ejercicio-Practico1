@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="jet_black">#0A0D12</color>
+    <color name="surface_black">#121821</color>
+    <color name="surface_black_alt">#18212D</color>
+    <color name="electric_blue">#1E6DFF</color>
+    <color name="electric_blue_light">#66A7FF</color>
+    <color name="blue_ripple">#332A7BFF</color>
+    <color name="text_primary">#F3F7FF</color>
+    <color name="text_secondary">#A8B9CF</color>
+</resources>

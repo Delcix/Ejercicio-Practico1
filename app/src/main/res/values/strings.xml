@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Ejercicio practico 1</string>
+
+    <string name="menu_principal">Principal</string>
+    <string name="menu_clientes">Clientes</string>
+    <string name="menu_servicios">Servicios</string>
+    <string name="menu_contactos">Contactos</string>
+    <string name="menu_ubicacion">Ubicacion</string>
+
+    <string name="home_title">SUCESOS y MAS</string>
+    <string name="home_description">Aplicacion informativa de la pyme con noticias, servicios, canales de contacto y ubicacion del local.</string>
+    <string name="home_news_title">Noticias destacadas</string>
+    <string name="home_news_image_placeholder">Espacio para imagen de noticia</string>
+    <string name="home_news_1_title">Resumen de la manana</string>
+    <string name="home_news_1">Boletin matutino: resumen de titulares locales y nacionales.</string>
+    <string name="home_news_2_title">Entrevista especial</string>
+    <string name="home_news_2">Entrevista del dia: emprendedores de la comunidad comparten sus experiencias.</string>
+    <string name="home_news_3_title">Cobertura semanal</string>
+    <string name="home_news_3">Especial semanal: cobertura de eventos y actividades culturales.</string>
+
+    <string name="clients_title">Clientes y aliados</string>
+    <string name="clients_description">Estos son algunos clientes que utilizan nuestros espacios informativos y publicitarios.</string>
+    <string name="client_1">Panaderia Central - Campanas de promocion en horario matutino.</string>
+    <string name="client_2">Clinica Vida Sana - Anuncios de jornadas medicas comunitarias.</string>
+    <string name="client_3">Ferreteria del Centro - Difusion de ofertas de temporada.</string>
+    <string name="client_4">Academia Futuro - Promocion de cursos y talleres formativos.</string>
+
+    <string name="services_title">Servicios</string>
+    <string name="services_description">Soluciones de comunicacion y difusion para empresas y organizaciones.</string>
+    <string name="service_1">Produccion de anuncios para radio y contenido digital.</string>
+    <string name="service_2">Cobertura de eventos en campo con reportes en vivo.</string>
+    <string name="service_3">Publicacion de notas informativas para plataformas web.</string>
+    <string name="service_4">Diseno de campanas de marca para redes sociales.</string>
+
+    <string name="contact_title">Canales de contacto</string>
+    <string name="contact_description">Conectate con nuestro equipo comercial y de produccion.</string>
+    <string name="contact_call">Llamar al local</string>
+    <string name="contact_email">Enviar correo</string>
+    <string name="contact_whatsapp">Escribir por WhatsApp</string>
+    <string name="contact_facebook">Abrir Facebook</string>
+    <string name="contact_instagram">Abrir Instagram</string>
+    <string name="contact_phone_number">50322223333</string>
+    <string name="contact_email_address">contacto@sucesosymas.com</string>
+    <string name="contact_email_subject">Consulta comercial</string>
+    <string name="contact_whatsapp_url">https://wa.me/50322223333</string>
+    <string name="contact_facebook_url">https://www.facebook.com/sucesosymas</string>
+    <string name="contact_instagram_url">https://www.instagram.com/sucesosymas</string>
+    <string name="error_no_app_available">No se encontro una aplicacion compatible.</string>
+
+    <string name="location_title">Ubicacion</string>
+    <string name="location_address">Direccion del local: Avenida Siempre Viva, Local 12, Centro Urbano, San Salvador.</string>
+    <string name="location_marker_title">SUCESOS y MAS</string>
+    <string name="location_selected_point">Punto seleccionado</string>
+    <string name="location_latitude_default">Latitud: --</string>
+    <string name="location_longitude_default">Longitud: --</string>
+    <string name="location_latitude_value">Latitud: %1$.6f</string>
+    <string name="location_longitude_value">Longitud: %1$.6f</string>
+    <string name="location_hint">Toca el mapa para consultar coordenadas y manten presionado para mover el marcador.</string>
+</resources>
