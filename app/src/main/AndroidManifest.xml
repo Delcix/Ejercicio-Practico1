@@ -18,6 +18,14 @@
             android:value="${MAPS_API_KEY}" />
 
         <activity
+            android:name=".ServiceDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NewsDetailActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

@@ -19,7 +19,7 @@ public class UbicacionFragment extends Fragment implements OnMapReadyCallback,
         GoogleMap.OnMapClickListener,
         GoogleMap.OnMapLongClickListener {
 
-    private static final LatLng LOCAL_COORDS = new LatLng(13.6929, -89.2182);
+    private static final LatLng LOCAL_COORDS = new LatLng(8.7774, -82.4320);
 
     private TextView txtLatitudeValue;
     private TextView txtLongitudeValue;

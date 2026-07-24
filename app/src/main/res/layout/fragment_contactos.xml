@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -20,41 +22,92 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="@string/contact_description" />
+            android:text="@string/contact_description"
+            android:textColor="@color/text_secondary" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnLlamar"
+        <GridLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="@string/contact_call" />
+            android:layout_marginTop="14dp"
+            android:columnCount="2"
+            android:useDefaultMargins="true">
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCorreo"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/contact_email" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLlamar"
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_columnWeight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/contact_call"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+                app:icon="@android:drawable/ic_menu_call"
+                app:iconGravity="textTop"
+                app:iconPadding="12dp"
+                app:iconTint="@color/electric_blue_light" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnWhatsapp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/contact_whatsapp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCorreo"
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_columnWeight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/contact_email"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+                app:icon="@android:drawable/ic_dialog_email"
+                app:iconGravity="textTop"
+                app:iconPadding="12dp"
+                app:iconTint="@color/electric_blue_light" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnFacebook"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/contact_facebook" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWhatsapp"
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_columnWeight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/contact_whatsapp"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+                app:icon="@android:drawable/sym_action_chat"
+                app:iconGravity="textTop"
+                app:iconPadding="12dp"
+                app:iconTint="@color/electric_blue_light" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnInstagram"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/contact_instagram" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFacebook"
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_columnWeight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/contact_facebook"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+                app:icon="@android:drawable/ic_menu_share"
+                app:iconGravity="textTop"
+                app:iconPadding="12dp"
+                app:iconTint="@color/electric_blue_light" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnInstagram"
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_columnSpan="2"
+                android:layout_columnWeight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/contact_instagram"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+                app:icon="@android:drawable/ic_menu_camera"
+                app:iconGravity="textTop"
+                app:iconPadding="12dp"
+                app:iconTint="@color/electric_blue_light" />
+
+        </GridLayout>
     </LinearLayout>
 </ScrollView>
